@@ -4,7 +4,7 @@
     "idmcRelease" : null,
     "productRelease" : null,
     "id" : "eYtwCufpoIkfnn1pxRWw0y",
-    "name" : "Versioned Mapping - Rename",
+    "name" : "Versioned Mapping - Rename renamed",
     "type" : "DTEMPLATE",
     "metadata" : {
       "modelVersion" : {
@@ -26,7 +26,7 @@
     }
   },
   "dataFileExtension" : "zip",
-  "updateTime" : "2026-12-22T10:56:10.213Z",
+  "updateTime" : "2026-12-22T10:57:56.582Z",
   "objectRefs" : [ ],
   "readableFileExtension" : "json",
   "readableFilePresent" : true
